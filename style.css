@@ -1,0 +1,100 @@
+/* Background */
+.stApp {
+    background: linear-gradient(
+        135deg,
+        #ffe4ec,
+        #9064c0
+    );
+}
+
+/* Main Title */
+h1 {
+    color: #3f3f46 !important;
+    text-align: center;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Headers */
+h2, h3 {
+    color: #4b5563 !important;
+}
+
+/* Labels */
+label {
+    color: #374151 !important;
+    font-weight: 600;
+}
+
+/* Metrics Cards */
+[data-testid="metric-container"] {
+    background: rgba(255,255,255,0.8);
+    border: 2px solid #e9d5ff;
+    border-radius: 20px;
+    padding: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+
+    animation: floatCard 3s ease-in-out infinite;
+}
+
+/* Inputs */
+.stNumberInput input {
+    background-color: white !important;
+    color: #111827 !important;
+    border-radius: 10px;
+}
+
+/* Button */
+.stButton > button {
+    background: linear-gradient(
+        90deg,
+        #f9a8d4,
+        #d8b4fe
+    );
+
+    color: #1f2937 !important;
+    border: none;
+    border-radius: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.stButton > button:hover {
+    transform: scale(1.05);
+}
+
+/* Success Message */
+.stSuccess {
+    background-color: #fdf2f8 !important;
+    color: #1f2937 !important;
+}
+
+/* Graph Containers */
+[data-testid="stVerticalBlock"] {
+    animation: fadeIn 1s ease;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+
+@keyframes floatCard {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-4px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
